@@ -16,8 +16,8 @@ This project uses the **DeepLabv3** model from PyTorch to perform background rem
 ## 📥 Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/background-removal.git
-cd background-removal
+git clone https://github.com/irfan-H4/virtual-background-removal-OpenCV.git
+cd virtual-background-removal-OpenCV
 ```
 
 ## 🧰 Step 2: Install Dependencies
