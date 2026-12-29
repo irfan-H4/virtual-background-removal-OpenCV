@@ -45,6 +45,6 @@ python virtual-bg.py
 
 This will process the images and generate `output.jpg` with the background replaced.
 
-![Original image](foreground.jpg)
+![Foreground photograph used as input](foreground.jpg)
 
-![Original image](output.jpg)
+![Person composited onto the replacement background](output.jpg)
